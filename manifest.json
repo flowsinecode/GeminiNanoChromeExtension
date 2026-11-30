@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Nano (Unofficial)",
+  "version": "1.0.0",
+  "description": "Chat with Gemini Nano run local on Chrome",
+  "minimum_chrome_version": "138",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GeminiNanoChromeExtension"
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
