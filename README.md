@@ -7,6 +7,8 @@
 - **Fully on-device**: Prompts are processed locally by Chrome's built-in Gemini Nano (`LanguageModel` Prompt API).
 - **No API key, no cost**: Zero external API calls or billing.
 - **Side panel chat**: Streaming responses, Markdown & code block rendering, stop generation, copy, and regenerate.
+- **Chat with files**: Attach text/code files, images, or audio via file picker, drag-and-drop, or clipboard paste.
+- **Export chat**: Download conversations and settings as a structured `.json` file.
 - **Persistent history & settings**: Saves conversations, theme, system prompt, language (`en`, `de`, `es`, `fr`, `ja`), temperature, and top-K in `chrome.storage.local`.
 
 ## Requirements
@@ -42,8 +44,8 @@ cd GeminiNanoChromeExtension
 
 1. Click the **Gemini Nano** icon in Chrome's toolbar to open the side panel.
 2. If the model has not been downloaded yet, click **Download model** in the setup banner.
-3. Type a prompt (or pick a starter prompt) and press `Enter` to send (`Shift+Enter` for a newline).
-4. Use the settings icon in the top bar to adjust output language, temperature, top-K, or system prompt.
+3. Type a prompt, attach files (text, code, image, or audio via the paperclip button, drag-and-drop, or paste), and press `Enter` to send (`Shift+Enter` for a newline).
+4. Use the export button in the top bar to download the current chat as `.json`, or open settings to adjust output language, temperature, top-K, or system prompt.
 
 ## Project structure
 

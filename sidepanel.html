@@ -40,6 +40,14 @@
           </svg>
         </button>
 
+        <button id="export-chat-btn" class="icon-btn" type="button" title="Export chat (.json)" aria-label="Export chat as JSON" disabled>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </button>
+
         <button id="new-chat-btn" class="icon-btn" type="button" title="New chat" aria-label="New chat">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 5v14M5 12h14"/>
@@ -109,8 +117,22 @@
       <div id="messages" class="messages" aria-live="polite"></div>
     </main>
 
-    <footer class="composer-wrap">
+    <footer id="composer-wrap" class="composer-wrap">
+      <div id="composer-notice" class="composer-notice" role="status" hidden></div>
+      <div id="attachment-list" class="attachment-list" aria-label="Attached files" hidden></div>
       <form id="chat-form" class="composer">
+        <input
+          id="file-input"
+          type="file"
+          multiple
+          hidden
+          accept=".txt,.md,.markdown,.csv,.tsv,.json,.jsonl,.xml,.yaml,.yml,.toml,.ini,.conf,.log,.sql,.html,.htm,.css,.scss,.js,.mjs,.cjs,.ts,.tsx,.jsx,.py,.java,.c,.cpp,.cc,.h,.hpp,.cs,.go,.rs,.rb,.php,.swift,.kt,.sh,.bash,.ps1,text/*,application/json,application/xml,image/*,audio/*"
+        />
+        <button id="attach-btn" class="composer-icon-btn" type="button" title="Attach file" aria-label="Attach file">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+          </svg>
+        </button>
         <textarea
           id="prompt-input"
           rows="1"
